@@ -534,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0184-department-highest-salary](https://github.com/25shivansh/dsa/tree/main/0184-department-highest-salary/) | Medium |
 | [0185-department-top-three-salaries](https://github.com/25shivansh/dsa/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0197-rising-temperature](https://github.com/25shivansh/dsa/tree/main/0197-rising-temperature/) | Easy |
+| [0584-find-customer-referee](https://github.com/25shivansh/dsa/tree/main/0584-find-customer-referee/) | Easy |
 | [0585-investments-in-2016](https://github.com/25shivansh/dsa/tree/main/0585-investments-in-2016/) | Medium |
 | [0620-not-boring-movies](https://github.com/25shivansh/dsa/tree/main/0620-not-boring-movies/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/25shivansh/dsa/tree/main/1068-product-sales-analysis-i/) | Easy |
